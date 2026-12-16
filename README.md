@@ -68,6 +68,17 @@ The dataset is in `datasets/flood.csv`. Update the dataset path in the notebook 
 
 ---
 
-## 👤 Author
+## 📁 Notebooks
 
-**Laxmikant Rakhade** · [LinkedIn](https://www.linkedin.com/in/laxmikant-rakhade2006/) · [GitHub](https://github.com/LaxmikantRakhade)
+| Notebook | Description |
+|---|---|
+| `FLOOD_PREDICTION_FINAL.ipynb` | Final version with all models, metrics and comparisons |
+| `FLOOD_PREDICTION.ipynb` | Earlier working version |
+| `FLOOD_PREDICTION_varun.ipynb` | Varun's version of the analysis |
+
+---
+
+## 👥 Team
+
+- **Laxmikant Rakhade** · [LinkedIn](https://www.linkedin.com/in/laxmikant-rakhade2006/) · [GitHub](https://github.com/LaxmikantRakhade)
+- **Varun**: contributor
